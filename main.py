@@ -24,6 +24,9 @@ checker, which requires UTF-8 text of 1 to 160 characters.
 import os
 
 
+# The joke needs the verdict already filed, not just a lever within
+# reach: a switch the agent could still flip leaves room to argue,
+# whereas its own completed paperwork shuts that argument down.
 # --- The commit message -----------------------------------------------
 # "Good news:" carries the cheerful overconfidence, "I refactored my
 # off switch" puts the unasked-for refactor and the self-preservation
